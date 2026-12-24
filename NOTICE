@@ -1,0 +1,14 @@
+Anime Recap voice data, compact edition 1
+
+Russian Vosk TTS 0.9 multi by Alpha Cephei. Source and model card:
+https://alphacephei.com/vosk/models/vosk-model-tts-ru-0.9-multi.zip
+Original SHA-256: 0aa332451ce46bfdbd620e74765fc16a4087988067c299969121ed0f8ed5bdf2
+See README.md and https://github.com/alphacep/vosk-tts.
+
+ruBert-base by the SberDevices team. See bert/README.md for the model
+card, authors and citation. Both model cards specify Apache License 2.0.
+
+Changes by Anime Recap: dictionary compressed with gzip as dictionary.gz.
+bert/model.onnx uses row-wise int8 storage for the large BERT matrices,
+with conversion back to float32 in the graph. Original acoustic weights,
+configuration and vocabulary preserved. No endorsement is implied.
